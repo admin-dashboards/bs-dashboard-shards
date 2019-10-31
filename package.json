@@ -7,7 +7,7 @@
   "author": "Catalin Vasile <contact@catalin.me>",
   "license": "MIT",
   "scripts": {
-    "start": "gulp"
+    "start": "node init && gulp"
   },
   "dependencies": {
     "browser-sync": "^2.24.5",
